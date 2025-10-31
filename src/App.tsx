@@ -6,7 +6,7 @@ import './App.css';
 // Initialize YourGPT
 YourGPT.init({
   widgetId: "your-widget-id",
-  endpoint:"https://widget.yourgpt.ai"
+  endpoint:"https://widget.yourgpt.ai?mobileWebView=true"
 }).then(() => {
   console.log("YourGPT initialized");
 }).catch((error) => {
